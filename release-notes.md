@@ -1,5 +1,6 @@
-## v1.5.5 — 2026-11-26
+## v1.5.6 — 2026-12-17
 
-- Add FG I and FG II with the same blue grade highlighting and HRM Portal overtime handling as AST 1 to AST 4; travel compensation remains available.
-- Add the uppercase last name and local save date (DD-MM-YY) to filled HTML filenames for daily backups.
-- Update the integrated one-page Quick Guide.
+- Declare outbound travel, return travel, both or neither for each mission. Unchecked journeys retain their entered values.
+- Apply validation, EHW consistency checks, compensation and PDF output only to selected journeys.
+- Save a no-travel choice without generating a Travel PDF page; EHW remains available within the mission period.
+- Preserve compatibility with previously saved HTML declarations and update the one-page Quick Guide.
