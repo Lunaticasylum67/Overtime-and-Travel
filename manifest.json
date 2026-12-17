@@ -3,13 +3,13 @@
   "product": "Overtime & Travel",
   "latest": {
     "stable": {
-      "version": "v1.5.5",
-      "date": "2026-11-26",
-      "summary": "FG I and FG II use the HRM Portal for overtime. Filled HTML backups include the last name and local save date.",
-      "html_url": "https://github.com/Lunaticasylum67/Overtime-and-Travel/releases/download/v1.5.5/Overtime-Travel-v1.5.5.html",
-      "guide_url": "https://github.com/Lunaticasylum67/Overtime-and-Travel/releases/download/v1.5.5/Overtime-Travel-Quick-Guide-v1.5.5.pdf",
-      "html_sha256": "0efdcc190845fa2b5dfb7f3e6c42173fb82ead0149dc5dc0c31295a9faadbda7",
-      "guide_sha256": "134799ef1fa6bee01e72ec6598cdd14814afb6af8504620e159ea614bcd9b35f"
+      "version": "v1.5.6",
+      "date": "2026-12-17",
+      "summary": "Declare outbound, return, both or no travel per mission. Only selected journeys are validated, compensated and included in Travel PDFs; EHW remains available.",
+      "html_url": "https://github.com/Lunaticasylum67/Overtime-and-Travel/releases/download/v1.5.6/Overtime-Travel-v1.5.6.html",
+      "guide_url": "https://github.com/Lunaticasylum67/Overtime-and-Travel/releases/download/v1.5.6/Overtime-Travel-Quick-Guide-v1.5.6.pdf",
+      "html_sha256": "cae491efc2522669031bfb51502249484f0ca8a3d5b968c1f7dfc2e762dd9b1a",
+      "guide_sha256": "a5590e90e875358a749d1c0268e8a1843b7cb6df7af4f8a8a94c6ba087526aa8"
     },
     "alpha": null
   }
