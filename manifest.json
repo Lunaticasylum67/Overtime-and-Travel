@@ -5,7 +5,7 @@
     "stable": {
       "version": "v1.5.7",
       "date": "2026-12-20",
-      "summary": "• Email preparation with attached PDF • Automatic editable HTML backups • Profile export / import • Faster daily EHW entry • Worked / Extra / Credit totals • Outbound / return travel selection • FG I / FG II grades",
+      "summary": "• Email preparation with attached PDF • Automatic editable HTML backups • Profile export / import • Faster daily EHW entry • Various interface improvements",
       "html_url": "https://github.com/Lunaticasylum67/Overtime-and-Travel/releases/download/v1.5.7/Overtime-Travel-v1.5.7.html",
       "guide_url": "https://github.com/Lunaticasylum67/Overtime-and-Travel/releases/download/v1.5.7/Overtime-Travel-Quick-Guide-v1.5.7.pdf",
       "html_sha256": "452dc8ed56ea28c2d2ccb09202e6ba61e546e922365bf69109a4cf9915a60ace",
@@ -16,7 +16,7 @@
   "history": [
     {
       "version": "v1.5.7",
-      "summary": "• Email preparation with attached PDF\n• Automatic editable HTML backups\n• Profile export / import\n• Faster daily EHW entry\n• Worked / Extra / Credit totals"
+      "summary": "• Email preparation with attached PDF\n• Automatic editable HTML backups\n• Profile export / import\n• Faster daily EHW entry\n• Various interface improvements"
     },
     {
       "version": "v1.5.6",
