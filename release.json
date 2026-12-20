@@ -1,14 +1,14 @@
 {
-  "version": "v1.5.6",
+  "version": "v1.5.7",
   "prerelease": false,
   "assets": [
     {
-      "path": "releases/v1.5.6/Overtime-Travel-v1.5.6.html",
-      "sha256": "cae491efc2522669031bfb51502249484f0ca8a3d5b968c1f7dfc2e762dd9b1a"
+      "path": "releases/v1.5.7/Overtime-Travel-v1.5.7.html",
+      "sha256": "452dc8ed56ea28c2d2ccb09202e6ba61e546e922365bf69109a4cf9915a60ace"
     },
     {
-      "path": "releases/v1.5.6/Overtime-Travel-Quick-Guide-v1.5.6.pdf",
-      "sha256": "a5590e90e875358a749d1c0268e8a1843b7cb6df7af4f8a8a94c6ba087526aa8"
+      "path": "releases/v1.5.7/Overtime-Travel-Quick-Guide-v1.5.7.pdf",
+      "sha256": "025dfcc6fb2dcef666ebf4dd6b5204c932b8b903e5212d62bfb17f084bec616b"
     }
   ]
 }
