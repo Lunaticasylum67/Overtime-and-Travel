@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: '8bed0283cfd06f376a0af7cee1b364b8ef94aa2a'
+          ref: 'a2e6b895eaec919bc9fe0959818fbb9041cd8449'
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
@@ -27,6 +27,17 @@ jobs:
         run: |
           npm install --no-save --ignore-scripts playwright@1.57.0
           npx playwright install --with-deps chromium
+      - name: Render integrated guide for visual inspection
+        run: |
+          python -m pip install pymupdf==1.26.7
+          python - <<'PY'
+          import fitz, base64
+          doc=fitz.open('releases/v1.5.7/Overtime-Travel-Quick-Guide-v1.5.7.pdf')
+          assert len(doc)==1
+          assert 'v1.5.7' in doc[0].get_text()
+          s=base64.b64encode(doc[0].get_pixmap().tobytes('png')).decode()
+          for i in range(0,len(s),4000): print('GUIDE_CHUNK='+s[i:i+4000])
+          PY
       - name: Verify offline guide and exports in Chromium
         run: node tools/release-smoke.cjs
       - name: Tag validated commit and publish assets
@@ -36,9 +47,9 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           if git rev-parse --verify refs/tags/v1.5.7 >/dev/null 2>&1; then
-            test "$(git rev-parse 'v1.5.7^{}')" = '8bed0283cfd06f376a0af7cee1b364b8ef94aa2a'
+            test "$(git rev-parse 'v1.5.7^{}')" = 'a2e6b895eaec919bc9fe0959818fbb9041cd8449'
           else
-            git tag -a v1.5.7 -m 'Release v1.5.7' '8bed0283cfd06f376a0af7cee1b364b8ef94aa2a'
+            git tag -a v1.5.7 -m 'Release v1.5.7' 'a2e6b895eaec919bc9fe0959818fbb9041cd8449'
             git push origin refs/tags/v1.5.7
           fi
           gh release create v1.5.7 releases/v1.5.7/Overtime-Travel-v1.5.7.html releases/v1.5.7/Overtime-Travel-Quick-Guide-v1.5.7.pdf --title 'Overtime & Travel v1.5.7' --notes-file release-notes.md --verify-tag --latest
