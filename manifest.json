@@ -3,14 +3,68 @@
   "product": "Overtime & Travel",
   "latest": {
     "stable": {
-      "version": "v1.5.6",
-      "date": "2026-12-17",
-      "summary": "Declare outbound, return, both or no travel per mission. Only selected journeys are validated, compensated and included in Travel PDFs; EHW remains available.",
-      "html_url": "https://github.com/Lunaticasylum67/Overtime-and-Travel/releases/download/v1.5.6/Overtime-Travel-v1.5.6.html",
-      "guide_url": "https://github.com/Lunaticasylum67/Overtime-and-Travel/releases/download/v1.5.6/Overtime-Travel-Quick-Guide-v1.5.6.pdf",
-      "html_sha256": "cae491efc2522669031bfb51502249484f0ca8a3d5b968c1f7dfc2e762dd9b1a",
-      "guide_sha256": "a5590e90e875358a749d1c0268e8a1843b7cb6df7af4f8a8a94c6ba087526aa8"
+      "version": "v1.5.7",
+      "date": "2026-12-20",
+      "summary": "v1.5.7: Save an editable HTML backup alongside PDF generation and email preparation; email export includes a separate PDF and an editable email file with that PDF attached. Add optional email settings with remembered recipients, editable subject and message, and a reminder when no signature image is present. Export and import staff profiles, signatures and email recipients between versions. Streamline daily EHW entry with mission date progression and previous justification suggestions; distinguish total Worked time, raw Extra hours and weighted Credit. Show improvements released since the installed version in update notifications, while preserving compatibility with older versions. Update the integrated one-page Quick Guide.\n\nv1.5.6: Declare outbound travel, return travel, both or neither per mission, while retaining unchecked journey values. Apply validation, EHW consistency checks, compensation and PDF output only to selected journeys. Keep no-travel missions available for EHW without generating a Travel PDF page.\n\nv1.5.5: Add FG I and FG II with the same HRM Portal overtime handling as AST 1 to AST 4. Name filled HTML copies with the last name and local save date (DD-MM-YY), for daily backups.",
+      "html_url": "https://github.com/Lunaticasylum67/Overtime-and-Travel/releases/download/v1.5.7/Overtime-Travel-v1.5.7.html",
+      "guide_url": "https://github.com/Lunaticasylum67/Overtime-and-Travel/releases/download/v1.5.7/Overtime-Travel-Quick-Guide-v1.5.7.pdf",
+      "html_sha256": "452dc8ed56ea28c2d2ccb09202e6ba61e546e922365bf69109a4cf9915a60ace",
+      "guide_sha256": "025dfcc6fb2dcef666ebf4dd6b5204c932b8b903e5212d62bfb17f084bec616b"
     },
     "alpha": null
-  }
+  },
+  "history": [
+    {
+      "version": "v1.5.7",
+      "summary": "Save an editable HTML backup alongside PDF generation and email preparation; email export includes a separate PDF and an editable email file with that PDF attached.\nAdd optional email settings with remembered recipients, editable subject and message, and a reminder when no signature image is present.\nExport and import staff profiles, signatures and email recipients between versions.\nStreamline daily EHW entry with mission date progression and previous justification suggestions; distinguish total Worked time, raw Extra hours and weighted Credit.\nShow improvements released since the installed version in update notifications, while preserving compatibility with older versions.\nUpdate the integrated one-page Quick Guide."
+    },
+    {
+      "version": "v1.5.6",
+      "summary": "Declare outbound travel, return travel, both or neither per mission, while retaining unchecked journey values.\nApply validation, EHW consistency checks, compensation and PDF output only to selected journeys.\nKeep no-travel missions available for EHW without generating a Travel PDF page."
+    },
+    {
+      "version": "v1.5.5",
+      "summary": "Add FG I and FG II with the same HRM Portal overtime handling as AST 1 to AST 4.\nName filled HTML copies with the last name and local save date (DD-MM-YY), for daily backups."
+    },
+    {
+      "version": "v1.5.4",
+      "summary": "Add mission dates including travel, with bidirectional checks between mission periods, EHW and journeys.\nSupport multiple non-worked breaks, deducted before coefficients, alongside lunch work and clear live time breakdowns.\nAdd Short Friday and explicit weekday categories; apply travel AM/PM at 12:00, or 13:30 for Short Friday, with no credit on regular working days or Long Friday.\nShow weekdays in mission summaries and highlight unusual Session STR dates without blocking exceptional cases.\nImprove entry saving and reuse, and align the integrated Quick Guide with the release."
+    },
+    {
+      "version": "v1.5.3",
+      "summary": "Direct AST 1–4 overtime declarations to the HRM Portal and keep travel compensation available."
+    },
+    {
+      "version": "v1.5.2",
+      "summary": "Fix Session STR day category to Standard.\nRecall the last saved EHW justification by activity.\nKeep different activities on separate EHW lines for the same date."
+    },
+    {
+      "version": "v1.5.1",
+      "summary": "Remove the text caret in dialogs.\nShow saved counts for missions, extra hours and travel declarations.\nHide empty saved-entry lists.\nUpdate the Quick Guide and make it available offline."
+    },
+    {
+      "version": "v1.5",
+      "summary": "Add Session STR with automatic Strasbourg prefilling and no duplicate activity.\nApply the Session STR timetable and restrict this activity to Monday–Thursday.\nAdd optional lunch work with editable From and To times.\nSupport entries across multiple months and missions spanning month boundaries.\nGenerate monthly EHW pages with automatic continuation after 21 lines.\nSupport multiple travel declarations with one PDF page per mission.\nSelect PDF content automatically and display the actual page count.\nOffer only export options matching the saved declarations.\nAdd explicit travel saving with a recap and Edit, Update, Cancel and Remove actions.\nStandardise Save and Update buttons with clear enabled and disabled states.\nHighlight invalid fields and suppress misleading credit previews.\nSeparate entry forms visually from saved entries.\nRestore fixed HH:MM entry with independent hours and minutes.\nOffer quarter-hour selections while allowing manual minute entry.\nRound interval starts down and ends up before applying coefficients.\nPreserve entered times and show the intervals used for calculations.\nReveal sections progressively as the profile and declarations are completed.\nCollapse completed profiles while keeping them editable.\nMove Declaration date to Declaration summary.\nShow the signature thumbnail or SIGNATURE MISSING in collapsed profiles.\nAdd Skip, Collapse and Edit missions controls without clearing data.\nCheck for updates silently at startup and preserve offline operation.\nUse the version button for update checks and display the update status on hover.\nShow newer versions in a download dialog and dismiss up-to-date confirmations after three seconds.\nLabel update notes with Changes and close the dialog when downloading.\nAdd equally sized version, Changelog and Quick Guide buttons in a right-hand stack.\nOpen Changelog and Quick Guide in dialogs that close outside, with Escape or with the close button.\nInclude a direct PDF link in Quick Guide and present travel before EHW in its instructions.\nPublish versioned HTML and PDF downloads on GitHub and Drive.\nMaintain a release manifest and a changelog grouped by stable version."
+    },
+    {
+      "version": "v1.4",
+      "summary": "Simplify Activities and missions into a mission-only section.\nKeep Regular work directly available in EHW.\nAdd an explanatory confirmation before forgetting saved browser data.\nStart PDF content at NONE and select it automatically as declarations are entered.\nPreserve manual PDF content choices while applicable.\nKeep Standard as the default Friday category.\nUpdate the one-page Quick Guide."
+    },
+    {
+      "version": "v1.3",
+      "summary": "Remember all profile fields, declaration date, preferences and signature in the browser.\nShow excluded normal hours with a smaller working-time and lunch breakdown.\nLeave zero-value Type 1, Type 2 and Type 3 PDF cells blank."
+    },
+    {
+      "version": "v1.2",
+      "summary": "Merge same-date EHW entries using the earliest start and latest end.\nPreserve activities and justifications when merging entries.\nRecalculate totals and PDF output after merging."
+    },
+    {
+      "version": "v1.1",
+      "summary": "Exclude normal working hours automatically from entered shifts.\nSupport Standard Friday and manually selected Long Friday schedules.\nApply EHW coefficients according to time and day category.\nDistinguish public holidays from office closing days.\nAdd live extra-hours and compensated-credit totals.\nHighlight missing or invalid EHW input."
+    },
+    {
+      "version": "v1.0",
+      "summary": "Combine EHW and travel time compensation in one offline HTML file.\nKeep EHW and travel calculations in independent modules.\nShare staff identity and an optional signature image between declarations.\nSupport multiple activities and missions within an EHW statement.\nGenerate EHW, travel or combined PDFs with fillable approval fields.\nSave filled HTML copies to resume declarations later."
+    }
+  ]
 }
