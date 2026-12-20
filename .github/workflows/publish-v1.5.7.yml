@@ -1,0 +1,44 @@
+name: Publish Overtime Travel v1.5.7
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-v1.5.7.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '8bed0283cfd06f376a0af7cee1b364b8ef94aa2a'
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Verify release hashes
+        run: |
+          node - <<'NODE'
+          const fs=require('fs'),c=require('crypto'),a=require('assert'),r=require('./release.json');
+          a.equal(r.version,'v1.5.7');a.equal(r.prerelease,false);
+          for(const x of r.assets)a.equal(c.createHash('sha256').update(fs.readFileSync(x.path)).digest('hex'),x.sha256);
+          NODE
+      - name: Install browser test dependencies
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.57.0
+          npx playwright install --with-deps chromium
+      - name: Verify offline guide and exports in Chromium
+        run: node tools/release-smoke.cjs
+      - name: Tag validated commit and publish assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git rev-parse --verify refs/tags/v1.5.7 >/dev/null 2>&1; then
+            test "$(git rev-parse 'v1.5.7^{}')" = '8bed0283cfd06f376a0af7cee1b364b8ef94aa2a'
+          else
+            git tag -a v1.5.7 -m 'Release v1.5.7' '8bed0283cfd06f376a0af7cee1b364b8ef94aa2a'
+            git push origin refs/tags/v1.5.7
+          fi
+          gh release create v1.5.7 releases/v1.5.7/Overtime-Travel-v1.5.7.html releases/v1.5.7/Overtime-Travel-Quick-Guide-v1.5.7.pdf --title 'Overtime & Travel v1.5.7' --notes-file release-notes.md --verify-tag --latest
